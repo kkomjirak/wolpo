@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김영수 사진집: 02. 초기 인스타그램형 대형 정사각 그리드</title>
+  <meta name="description" content="초기 인스타그램 스타일의 정사각형 큰 썸네일 개인 온라인 사진 갤러리">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Noto+Sans+KR:wght@400;500;700&family=Syne:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./page.css">
+</head>
+<body>
+  <a class="skip" href="#square-gallery">사진 격자로 바로 가기</a>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="김영수 사진집 처음으로">김영수 사진집</a>
+      <nav class="topbar__links" aria-label="갤러리 메뉴">
+        <a class="topbar__link" href="#square-gallery">정사각 앨범</a>
+        <a class="topbar__link" href="../../index.html">6개 레이아웃 비교</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="profile-hero">
+      <div class="container profile-hero__grid">
+        <div class="profile-hero__identity">
+          <h1 class="profile-hero__title">정사각 액자에 담은 12점의 기록</h1>
+          <p class="profile-hero__bio">초기 인스타그램처럼 깔끔한 정사각 격자입니다. 사진을 누르면 원본 비율 그대로 크게 열립니다.</p>
+        </div>
+        <div class="profile-hero__controls">
+          <div class="density-switch" role="group" aria-label="사진 크기 전환">
+            <button class="density-btn" type="button" data-density-btn="normal" aria-pressed="true">3칸 보기</button>
+            <button class="density-btn" type="button" data-density-btn="large" aria-pressed="false">2칸 크게 보기</button>
+          </div>
+          <p class="profile-hero__hint">모바일에서는 2칸과 1칸 크게 보기로 바뀝니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="square-section" id="square-gallery" aria-label="정사각 사진 격자">
+      <div class="container">
+        <div class="square-grid" data-density-target data-density="normal">
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/1920px-Herbert_Lake_beim_Icefields_Parkway.jpg"
+              data-title="아침 안개 낀 호수"
+              data-meta="작품 번호 01, 산과 물">
+              <figure class="square-frame" data-slot="sq-1" data-alt="설산과 전나무가 잔잔한 호수에 비친 아침 풍경">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/1280px-Herbert_Lake_beim_Icefields_Parkway.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/960px-Herbert_Lake_beim_Icefields_Parkway.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/1280px-Herbert_Lake_beim_Icefields_Parkway.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="3239" height="2160" alt="설산과 전나무가 잔잔한 호수에 비친 아침 풍경" fetchpriority="high">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">아침 안개 낀 호수</span>
+                <span class="square-code">01</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg/1920px-Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg"
+              data-title="해 질 녘 어리목 숲길"
+              data-meta="작품 번호 02, 숲과 길">
+              <figure class="square-frame" data-slot="sq-2" data-alt="해 질 녘 안개 낀 숲속 나무 계단">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg/1280px-Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg/960px-Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg/1280px-Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="6392" height="4319" alt="해 질 녘 안개 낀 숲속 나무 계단" style="object-position: 45% 60%" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">해 질 녘 어리목 숲길</span>
+                <span class="square-code">02</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg/1920px-Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg"
+              data-title="석양에 물든 호수 절벽"
+              data-meta="작품 번호 03, 강과 바다">
+              <figure class="square-frame" data-slot="sq-3" data-alt="저녁 노을에 금빛으로 물든 호숫가 석회암 절벽">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg/1280px-Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg/960px-Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg/1280px-Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="4912" height="3264" alt="저녁 노을에 금빛으로 물든 호숫가 석회암 절벽" style="object-position: 60% 60%" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">석양에 물든 호수 절벽</span>
+                <span class="square-code">03</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1920px-Alley_in_Gamla_Stan%2C_Stockholm.jpg"
+              data-title="오래된 돌바닥 골목"
+              data-meta="작품 번호 04, 거리와 빛">
+              <figure class="square-frame" data-slot="sq-4" data-alt="황토빛 건물 사이로 이어지는 오래된 돌바닥 골목">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1280px-Alley_in_Gamla_Stan%2C_Stockholm.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/960px-Alley_in_Gamla_Stan%2C_Stockholm.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1280px-Alley_in_Gamla_Stan%2C_Stockholm.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="4000" height="6000" alt="황토빛 건물 사이로 이어지는 오래된 돌바닥 골목" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">오래된 돌바닥 골목</span>
+                <span class="square-code">04</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boat_on_Pill_Foreshore_-_DSC_0175.jpg/1920px-Boat_on_Pill_Foreshore_-_DSC_0175.jpg"
+              data-title="강변 풀밭 위의 나무배"
+              data-meta="작품 번호 05, 강과 바다">
+              <figure class="square-frame" data-slot="sq-5" data-alt="저녁 빛 아래 강변 풀밭에 쉬고 있는 낡은 나무배">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boat_on_Pill_Foreshore_-_DSC_0175.jpg/1280px-Boat_on_Pill_Foreshore_-_DSC_0175.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boat_on_Pill_Foreshore_-_DSC_0175.jpg/960px-Boat_on_Pill_Foreshore_-_DSC_0175.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boat_on_Pill_Foreshore_-_DSC_0175.jpg/1280px-Boat_on_Pill_Foreshore_-_DSC_0175.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="5952" height="3968" alt="저녁 빛 아래 강변 풀밭에 쉬고 있는 낡은 나무배" style="object-position: 50% 65%" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">강변 풀밭 위의 나무배</span>
+                <span class="square-code">05</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Dover_White_Cliffs_1.jpg/1920px-Dover_White_Cliffs_1.jpg"
+              data-title="해 질 녘 하얀 해안 절벽"
+              data-meta="작품 번호 06, 강과 바다">
+              <figure class="square-frame" data-slot="sq-6" data-alt="낮은 저녁 햇빛을 받은 바다 위 하얀 백악 절벽">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Dover_White_Cliffs_1.jpg/1280px-Dover_White_Cliffs_1.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Dover_White_Cliffs_1.jpg/960px-Dover_White_Cliffs_1.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Dover_White_Cliffs_1.jpg/1280px-Dover_White_Cliffs_1.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="4580" height="5000" alt="낮은 저녁 햇빛을 받은 바다 위 하얀 백악 절벽" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">해 질 녘 하얀 해안 절벽</span>
+                <span class="square-code">06</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG/1920px-Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG"
+              data-title="붉은 낙엽 쌓인 오솔길"
+              data-meta="작품 번호 07, 숲과 길">
+              <figure class="square-frame" data-slot="sq-7" data-alt="붉은 낙엽이 소복이 쌓인 너도밤나무 숲 오솔길">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG/1280px-Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG/960px-Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG/1280px-Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="3000" height="2000" alt="붉은 낙엽이 소복이 쌓인 너도밤나무 숲 오솔길" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">붉은 낙엽 쌓인 오솔길</span>
+                <span class="square-code">07</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/342_East_Church_Street_Frederick_MD1.jpg/1920px-342_East_Church_Street_Frederick_MD1.jpg"
+              data-title="초록 덧문이 달린 벽돌집"
+              data-meta="작품 번호 08, 거리와 빛">
+              <figure class="square-frame" data-slot="sq-8" data-alt="초록색 나무 덧문이 달린 고즈넉한 벽돌 주택">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/342_East_Church_Street_Frederick_MD1.jpg/1280px-342_East_Church_Street_Frederick_MD1.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/342_East_Church_Street_Frederick_MD1.jpg/960px-342_East_Church_Street_Frederick_MD1.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/342_East_Church_Street_Frederick_MD1.jpg/1280px-342_East_Church_Street_Frederick_MD1.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="5874" height="5807" alt="초록색 나무 덧문이 달린 고즈넉한 벽돌 주택" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">초록 덧문이 달린 벽돌집</span>
+                <span class="square-code">08</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rosa_canina_focus_stacked-20220522-RM-123334.jpg/1920px-Rosa_canina_focus_stacked-20220522-RM-123334.jpg"
+              data-title="숲 그늘 아래 들장미"
+              data-meta="작품 번호 09, 들꽃과 빛">
+              <figure class="square-frame" data-slot="sq-9" data-alt="짙은 녹음 앞에서 피어난 연분홍 들장미 한 송이">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rosa_canina_focus_stacked-20220522-RM-123334.jpg/1280px-Rosa_canina_focus_stacked-20220522-RM-123334.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rosa_canina_focus_stacked-20220522-RM-123334.jpg/960px-Rosa_canina_focus_stacked-20220522-RM-123334.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Rosa_canina_focus_stacked-20220522-RM-123334.jpg/1280px-Rosa_canina_focus_stacked-20220522-RM-123334.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="5182" height="3886" alt="짙은 녹음 앞에서 피어난 연분홍 들장미 한 송이" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">숲 그늘 아래 들장미</span>
+                <span class="square-code">09</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A_boat_rests_unused_near_the_Acheloos_river_delta.jpg/1920px-A_boat_rests_unused_near_the_Acheloos_river_delta.jpg"
+              data-title="거울 같은 수면 위 붉은 배"
+              data-meta="작품 번호 10, 강과 바다">
+              <figure class="square-frame" data-slot="sq-10" data-alt="저녁 구름이 비친 고요한 물가 위의 작은 붉은 나룻배">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A_boat_rests_unused_near_the_Acheloos_river_delta.jpg/1280px-A_boat_rests_unused_near_the_Acheloos_river_delta.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A_boat_rests_unused_near_the_Acheloos_river_delta.jpg/960px-A_boat_rests_unused_near_the_Acheloos_river_delta.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A_boat_rests_unused_near_the_Acheloos_river_delta.jpg/1280px-A_boat_rests_unused_near_the_Acheloos_river_delta.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="5472" height="3648" alt="저녁 구름이 비친 고요한 물가 위의 작은 붉은 나룻배" style="object-position: 50% 55%" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">거울 같은 수면 위 붉은 배</span>
+                <span class="square-code">10</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Lamp_with_a_lampshade_illuminated_by_sunlight.jpg/1920px-Lamp_with_a_lampshade_illuminated_by_sunlight.jpg"
+              data-title="오후 햇빛과 스탠드 그림자"
+              data-meta="작품 번호 11, 거리와 빛">
+              <figure class="square-frame" data-slot="sq-11" data-alt="벽면에 길게 그림자를 드리운 창가 스탠드 조명">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Lamp_with_a_lampshade_illuminated_by_sunlight.jpg/1280px-Lamp_with_a_lampshade_illuminated_by_sunlight.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Lamp_with_a_lampshade_illuminated_by_sunlight.jpg/960px-Lamp_with_a_lampshade_illuminated_by_sunlight.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Lamp_with_a_lampshade_illuminated_by_sunlight.jpg/1280px-Lamp_with_a_lampshade_illuminated_by_sunlight.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="3877" height="5323" alt="벽면에 길게 그림자를 드리운 창가 스탠드 조명" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">오후 햇빛과 스탠드 그림자</span>
+                <span class="square-code">11</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="square-card" data-gallery-item>
+            <button class="square-trigger" type="button" data-photo-trigger
+              data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Desna_river_Vinn_meadow_2016_G9.jpg/1920px-Desna_river_Vinn_meadow_2016_G9.jpg"
+              data-title="새벽 물안개와 갈대 강변"
+              data-meta="작품 번호 12, 강과 바다">
+              <figure class="square-frame" data-slot="sq-12" data-alt="이른 아침 하얀 물안개가 피어오르는 강과 갈대밭">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Desna_river_Vinn_meadow_2016_G9.jpg/1280px-Desna_river_Vinn_meadow_2016_G9.jpg"
+                     srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Desna_river_Vinn_meadow_2016_G9.jpg/960px-Desna_river_Vinn_meadow_2016_G9.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Desna_river_Vinn_meadow_2016_G9.jpg/1280px-Desna_river_Vinn_meadow_2016_G9.jpg 1280w"
+                     sizes="(min-width: 60rem) 32vw, 48vw"
+                     width="6000" height="3850" alt="이른 아침 하얀 물안개가 피어오르는 강과 갈대밭" loading="lazy">
+              </figure>
+              <div class="square-meta">
+                <span class="square-title">새벽 물안개와 갈대 강변</span>
+                <span class="square-code">12</span>
+              </div>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox__inner">
+      <div class="lightbox__top">
+        <span class="lightbox__count" id="lightbox-count">1 / 12</span>
+        <button class="btn btn--secondary" type="button" id="lightbox-close">닫기</button>
+      </div>
+      <div class="lightbox__stage">
+        <img id="lightbox-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/1280px-Herbert_Lake_beim_Icefields_Parkway.jpg" alt="설산과 전나무가 잔잔한 호수에 비친 아침 풍경" width="1280" height="853">
+      </div>
+      <div class="lightbox__foot">
+        <div class="lightbox__info">
+          <h2 class="lightbox__title" id="lightbox-title">작품 제목</h2>
+          <p class="lightbox__meta" id="lightbox-meta"></p>
+        </div>
+        <div class="lightbox__controls">
+          <button class="btn btn--secondary" type="button" id="lightbox-prev">이전 사진</button>
+          <button class="btn" type="button" id="lightbox-next">다음 사진</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__row">
+        <span class="footer__sign">김영수 사진집</span>
+        <p class="footer__note">사진 한 장 한 장에 집중할 수 있도록 꾸민 정사각 온라인 앨범입니다.</p>
+      </div>
+      <p class="footer__credits" data-credits>
+        Photographs:
+        <a href="https://commons.wikimedia.org/wiki/File:Herbert_Lake_beim_Icefields_Parkway.jpg">Florian Fuchs</a> (CC BY 3.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg">Basile Morin</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Olkhon_Island,_Capes,_cliffs_at_sunset,_Lake_Baikal,_Russia.jpg">Vyacheslav Argenberg</a> (CC BY 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Alley_in_Gamla_Stan,_Stockholm.jpg">OleNeitzel</a> (CC BY 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Boat_on_Pill_Foreshore_-_DSC_0175.jpg">Tadeusz Hare</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Dover_White_Cliffs_1.jpg">kallerna</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_(cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje).JPG">Pudelek (Marcin Szala)</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:342_East_Church_Street_Frederick_MD1.jpg">Acroterion</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Rosa_canina_focus_stacked-20220522-RM-123334.jpg">Ermell</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:A_boat_rests_unused_near_the_Acheloos_river_delta.jpg">Dimitrios Tzortzis</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Lamp_with_a_lampshade_illuminated_by_sunlight.jpg">LoMit</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Desna_river_Vinn_meadow_2016_G9.jpg">George Chernilevsky</a> (Public domain, Wikimedia Commons).
+      </p>
+    </div>
+  </footer>
+
+  <script src="../shared/gallery.js"></script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

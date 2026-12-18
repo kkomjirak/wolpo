@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김영수 사진집: 04. 초기 인스타그램형 1열 대형 피드</title>
+  <meta name="description" content="한 장씩 천천히 넘겨보는 초기 인스타그램 스타일의 단일 열 큰 사진 갤러리">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./page.css">
+</head>
+<body>
+  <a class="skip" href="#photo-feed">사진 피드로 바로 가기</a>
+
+  <header class="slab-nav">
+    <div class="container slab-nav__inner">
+      <a class="slab-nav__mark" href="#top" aria-label="김영수 사진 일기 처음으로">김영수 사진 일기</a>
+      <nav class="slab-nav__links" aria-label="갤러리 이동">
+        <a class="slab-nav__link" href="#photo-feed">사진 피드</a>
+        <a class="slab-nav__link" href="../../index.html">6개 레이아웃 비교</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="feed-layout">
+    <div class="container feed-shell">
+      <aside class="feed-rail" aria-label="사진 주제 선택">
+        <h1 class="rail-title">한 장씩 천천히 보는 사진 일기</h1>
+        <p class="rail-desc">복잡한 기능 없이 스크롤만으로 큰 사진을 한 장씩 감상합니다.</p>
+        <div class="rail-filters" role="group" aria-label="사진 주제">
+          <button class="rail-btn" type="button" data-filter="all" aria-pressed="true">전체 8점</button>
+          <button class="rail-btn" type="button" data-filter="nature" aria-pressed="false">산과 숲</button>
+          <button class="rail-btn" type="button" data-filter="water" aria-pressed="false">강과 호수</button>
+          <button class="rail-btn" type="button" data-filter="town" aria-pressed="false">마을과 빛</button>
+        </div>
+        <p class="rail-status" id="gallery-status" aria-live="polite">전체 사진 8점</p>
+      </aside>
+
+      <section class="feed-stream" id="photo-feed" aria-label="대형 1열 사진 피드">
+
+        <article class="feed-post" data-gallery-item data-category="water" data-title="아침 안개 낀 호수" data-meta="바람이 멈춘 새벽, 호수 위에 비친 전나무와 눈 덮인 산봉우리">
+          <div class="feed-post__header">
+            <h2 class="feed-post__title">아침 안개 낀 호수</h2>
+            <span class="feed-post__place">강과 호수</span>
+          </div>
+          <button class="feed-trigger" type="button" data-photo-trigger aria-label="아침 안개 낀 호수 크게 보기"
+            data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/1920px-Herbert_Lake_beim_Icefields_Parkway.jpg"
+            data-title="아침 안개 낀 호수"
+            data-meta="바람이 멈춘 새벽, 호수 위에 비친 전나무와 눈 덮인 산봉우리">
+            <figure class="feed-frame" data-slot="fd-1" data-alt="설산과 전나무가 잔잔한 호수에 비친 아침 풍경">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/1280px-Herbert_Lake_beim_Icefields_Parkway.jpg"
+                   srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/960px-Herbert_Lake_beim_Icefields_Parkway.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/1280px-Herbert_Lake_beim_Icefields_Parkway.jpg 1280w"
+                   sizes="(min-width: 60rem) 860px, 94vw"
+                   width="3239" height="2160" alt="설산과 전나무가 잔잔한 호수에 비친 아침 풍경" fetchpriority="high">
+            </figure>
+          </button>
+          <div class="feed-post__foot">
+            <p class="feed-post__caption">바람이 멈춘 새벽, 호수 위에 비친 전나무와 눈 덮인 산봉우리.</p>
+            <button class="feed-post__zoom" type="button" data-photo-trigger>전체화면 보기</button>
+          </div>
+        </article>
+
+        <article class="feed-post" data-gallery-item data-category="nature" data-title="해 질 녘 어리목 숲길" data-meta="안개가 천천히 내려앉는 저녁 숲속의 나무 계단">
+          <div class="feed-post__header">
+            <h2 class="feed-post__title">해 질 녘 어리목 숲길</h2>
+            <span class="feed-post__place">산과 숲</span>
+          </div>
+          <button class="feed-trigger" type="button" data-photo-trigger aria-label="해 질 녘 어리목 숲길 크게 보기"
+            data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg/1920px-Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg"
+            data-title="해 질 녘 어리목 숲길"
+            data-meta="안개가 천천히 내려앉는 저녁 숲속의 나무 계단">
+            <figure class="feed-frame" data-slot="fd-2" data-alt="해 질 녘 안개 낀 숲속 나무 계단">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg/1280px-Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg"
+                   srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg/960px-Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg/1280px-Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg 1280w"
+                   sizes="(min-width: 60rem) 860px, 94vw"
+                   width="6392" height="4319" alt="해 질 녘 안개 낀 숲속 나무 계단" style="object-position: 45% 60%" loading="lazy">
+            </figure>
+          </button>
+          <div class="feed-post__foot">
+            <p class="feed-post__caption">안개가 천천히 내려앉는 저녁 숲속의 나무 계단.</p>
+            <button class="feed-post__zoom" type="button" data-photo-trigger>전체화면 보기</button>
+          </div>
+        </article>
+
+        <article class="feed-post" data-gallery-item data-category="town" data-title="오래된 돌바닥 골목" data-meta="오래된 벽면 사이로 부드럽게 스며드는 늦은 오후의 빛">
+          <div class="feed-post__header">
+            <h2 class="feed-post__title">오래된 돌바닥 골목</h2>
+            <span class="feed-post__place">마을과 빛</span>
+          </div>
+          <button class="feed-trigger" type="button" data-photo-trigger aria-label="오래된 돌바닥 골목 크게 보기"
+            data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1920px-Alley_in_Gamla_Stan%2C_Stockholm.jpg"
+            data-title="오래된 돌바닥 골목"
+            data-meta="오래된 벽면 사이로 부드럽게 스며드는 늦은 오후의 빛">
+            <figure class="feed-frame feed-frame--portrait" data-slot="fd-3" data-alt="황토빛 건물 사이로 이어지는 오래된 돌바닥 골목">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1280px-Alley_in_Gamla_Stan%2C_Stockholm.jpg"
+                   srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/960px-Alley_in_Gamla_Stan%2C_Stockholm.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alley_in_Gamla_Stan%2C_Stockholm.jpg/1280px-Alley_in_Gamla_Stan%2C_Stockholm.jpg 1280w"
+                   sizes="(min-width: 60rem) 680px, 94vw"
+                   width="4000" height="6000" alt="황토빛 건물 사이로 이어지는 오래된 돌바닥 골목" loading="lazy">
+            </figure>
+          </button>
+          <div class="feed-post__foot">
+            <p class="feed-post__caption">오래된 벽면 사이로 부드럽게 스며드는 늦은 오후의 빛.</p>
+            <button class="feed-post__zoom" type="button" data-photo-trigger>전체화면 보기</button>
+          </div>
+        </article>
+
+        <article class="feed-post" data-gallery-item data-category="water" data-title="강변 풀밭 위의 나무배" data-meta="물 빠진 저녁 강가에 조용히 머무는 낡은 나무배 한 척">
+          <div class="feed-post__header">
+            <h2 class="feed-post__title">강변 풀밭 위의 나무배</h2>
+            <span class="feed-post__place">강과 호수</span>
+          </div>
+          <button class="feed-trigger" type="button" data-photo-trigger aria-label="강변 풀밭 위의 나무배 크게 보기"
+            data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boat_on_Pill_Foreshore_-_DSC_0175.jpg/1920px-Boat_on_Pill_Foreshore_-_DSC_0175.jpg"
+            data-title="강변 풀밭 위의 나무배"
+            data-meta="물 빠진 저녁 강가에 조용히 머무는 낡은 나무배 한 척">
+            <figure class="feed-frame" data-slot="fd-4" data-alt="저녁 빛 아래 강변 풀밭에 쉬고 있는 낡은 나무배">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boat_on_Pill_Foreshore_-_DSC_0175.jpg/1280px-Boat_on_Pill_Foreshore_-_DSC_0175.jpg"
+                   srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boat_on_Pill_Foreshore_-_DSC_0175.jpg/960px-Boat_on_Pill_Foreshore_-_DSC_0175.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Boat_on_Pill_Foreshore_-_DSC_0175.jpg/1280px-Boat_on_Pill_Foreshore_-_DSC_0175.jpg 1280w"
+                   sizes="(min-width: 60rem) 860px, 94vw"
+                   width="5952" height="3968" alt="저녁 빛 아래 강변 풀밭에 쉬고 있는 낡은 나무배" style="object-position: 50% 65%" loading="lazy">
+            </figure>
+          </button>
+          <div class="feed-post__foot">
+            <p class="feed-post__caption">물 빠진 저녁 강가에 조용히 머무는 낡은 나무배 한 척.</p>
+            <button class="feed-post__zoom" type="button" data-photo-trigger>전체화면 보기</button>
+          </div>
+        </article>
+
+        <article class="feed-post" data-gallery-item data-category="nature" data-title="붉은 낙엽 쌓인 오솔길" data-meta="늦가을 햇살이 길게 누운 너도밤나무 숲 오솔길">
+          <div class="feed-post__header">
+            <h2 class="feed-post__title">붉은 낙엽 쌓인 오솔길</h2>
+            <span class="feed-post__place">산과 숲</span>
+          </div>
+          <button class="feed-trigger" type="button" data-photo-trigger aria-label="붉은 낙엽 쌓인 오솔길 크게 보기"
+            data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG/1920px-Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG"
+            data-title="붉은 낙엽 쌓인 오솔길"
+            data-meta="늦가을 햇살이 길게 누운 너도밤나무 숲 오솔길">
+            <figure class="feed-frame" data-slot="fd-5" data-alt="붉은 낙엽이 소복이 쌓인 너도밤나무 숲 오솔길">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG/1280px-Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG"
+                   srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG/960px-Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG/1280px-Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_%28cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje%29.JPG 1280w"
+                   sizes="(min-width: 60rem) 860px, 94vw"
+                   width="3000" height="2000" alt="붉은 낙엽이 소복이 쌓인 너도밤나무 숲 오솔길" loading="lazy">
+            </figure>
+          </button>
+          <div class="feed-post__foot">
+            <p class="feed-post__caption">늦가을 햇살이 길게 누운 너도밤나무 숲 오솔길.</p>
+            <button class="feed-post__zoom" type="button" data-photo-trigger>전체화면 보기</button>
+          </div>
+        </article>
+
+        <article class="feed-post" data-gallery-item data-category="town" data-title="오후 햇빛과 스탠드 그림자" data-meta="창문 너머 들어온 빛이 벽 위에 그려 놓은 스탠드 그림자">
+          <div class="feed-post__header">
+            <h2 class="feed-post__title">오후 햇빛과 스탠드 그림자</h2>
+            <span class="feed-post__place">마을과 빛</span>
+          </div>
+          <button class="feed-trigger" type="button" data-photo-trigger aria-label="오후 햇빛과 스탠드 그림자 크게 보기"
+            data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Lamp_with_a_lampshade_illuminated_by_sunlight.jpg/1920px-Lamp_with_a_lampshade_illuminated_by_sunlight.jpg"
+            data-title="오후 햇빛과 스탠드 그림자"
+            data-meta="창문 너머 들어온 빛이 벽 위에 그려 놓은 스탠드 그림자">
+            <figure class="feed-frame feed-frame--portrait" data-slot="fd-6" data-alt="벽면에 길게 그림자를 드리운 창가 스탠드 조명">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Lamp_with_a_lampshade_illuminated_by_sunlight.jpg/1280px-Lamp_with_a_lampshade_illuminated_by_sunlight.jpg"
+                   srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Lamp_with_a_lampshade_illuminated_by_sunlight.jpg/960px-Lamp_with_a_lampshade_illuminated_by_sunlight.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Lamp_with_a_lampshade_illuminated_by_sunlight.jpg/1280px-Lamp_with_a_lampshade_illuminated_by_sunlight.jpg 1280w"
+                   sizes="(min-width: 60rem) 680px, 94vw"
+                   width="3877" height="5323" alt="벽면에 길게 그림자를 드리운 창가 스탠드 조명" loading="lazy">
+            </figure>
+          </button>
+          <div class="feed-post__foot">
+            <p class="feed-post__caption">창문 너머 들어온 빛이 벽 위에 그려 놓은 스탠드 그림자.</p>
+            <button class="feed-post__zoom" type="button" data-photo-trigger>전체화면 보기</button>
+          </div>
+        </article>
+
+        <article class="feed-post" data-gallery-item data-category="water" data-title="거울 같은 수면 위 붉은 배" data-meta="잔물결마저 잠든 저녁 강물 위에 떠 있는 작은 나룻배">
+          <div class="feed-post__header">
+            <h2 class="feed-post__title">거울 같은 수면 위 붉은 배</h2>
+            <span class="feed-post__place">강과 호수</span>
+          </div>
+          <button class="feed-trigger" type="button" data-photo-trigger aria-label="거울 같은 수면 위 붉은 배 크게 보기"
+            data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A_boat_rests_unused_near_the_Acheloos_river_delta.jpg/1920px-A_boat_rests_unused_near_the_Acheloos_river_delta.jpg"
+            data-title="거울 같은 수면 위 붉은 배"
+            data-meta="잔물결마저 잠든 저녁 강물 위에 떠 있는 작은 나룻배">
+            <figure class="feed-frame" data-slot="fd-7" data-alt="저녁 구름이 비친 고요한 물가 위의 작은 붉은 나룻배">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A_boat_rests_unused_near_the_Acheloos_river_delta.jpg/1280px-A_boat_rests_unused_near_the_Acheloos_river_delta.jpg"
+                   srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A_boat_rests_unused_near_the_Acheloos_river_delta.jpg/960px-A_boat_rests_unused_near_the_Acheloos_river_delta.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/A_boat_rests_unused_near_the_Acheloos_river_delta.jpg/1280px-A_boat_rests_unused_near_the_Acheloos_river_delta.jpg 1280w"
+                   sizes="(min-width: 60rem) 860px, 94vw"
+                   width="5472" height="3648" alt="저녁 구름이 비친 고요한 물가 위의 작은 붉은 나룻배" style="object-position: 50% 55%" loading="lazy">
+            </figure>
+          </button>
+          <div class="feed-post__foot">
+            <p class="feed-post__caption">잔물결마저 잠든 저녁 강물 위에 떠 있는 작은 나룻배.</p>
+            <button class="feed-post__zoom" type="button" data-photo-trigger>전체화면 보기</button>
+          </div>
+        </article>
+
+        <article class="feed-post" data-gallery-item data-category="water" data-title="새벽 물안개와 갈대 강변" data-meta="동트기 직전 물안개가 천천히 강변 갈대 위로 퍼지는 시간">
+          <div class="feed-post__header">
+            <h2 class="feed-post__title">새벽 물안개와 갈대 강변</h2>
+            <span class="feed-post__place">강과 호수</span>
+          </div>
+          <button class="feed-trigger" type="button" data-photo-trigger aria-label="새벽 물안개와 갈대 강변 크게 보기"
+            data-full-src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Desna_river_Vinn_meadow_2016_G9.jpg/1920px-Desna_river_Vinn_meadow_2016_G9.jpg"
+            data-title="새벽 물안개와 갈대 강변"
+            data-meta="동트기 직전 물안개가 천천히 강변 갈대 위로 퍼지는 시간">
+            <figure class="feed-frame" data-slot="fd-8" data-alt="이른 아침 하얀 물안개가 피어오르는 강과 갈대밭">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Desna_river_Vinn_meadow_2016_G9.jpg/1280px-Desna_river_Vinn_meadow_2016_G9.jpg"
+                   srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Desna_river_Vinn_meadow_2016_G9.jpg/960px-Desna_river_Vinn_meadow_2016_G9.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Desna_river_Vinn_meadow_2016_G9.jpg/1280px-Desna_river_Vinn_meadow_2016_G9.jpg 1280w"
+                   sizes="(min-width: 60rem) 860px, 94vw"
+                   width="6000" height="3850" alt="이른 아침 하얀 물안개가 피어오르는 강과 갈대밭" loading="lazy">
+            </figure>
+          </button>
+          <div class="feed-post__foot">
+            <p class="feed-post__caption">동트기 직전 물안개가 천천히 강변 갈대 위로 퍼지는 시간.</p>
+            <button class="feed-post__zoom" type="button" data-photo-trigger>전체화면 보기</button>
+          </div>
+        </article>
+
+      </section>
+    </div>
+  </main>
+
+  <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox__inner">
+      <div class="lightbox__top">
+        <span class="lightbox__count" id="lightbox-count">1 / 8</span>
+        <button class="btn btn--quiet" type="button" id="lightbox-close">닫기</button>
+      </div>
+      <div class="lightbox__stage">
+        <img id="lightbox-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Herbert_Lake_beim_Icefields_Parkway.jpg/1280px-Herbert_Lake_beim_Icefields_Parkway.jpg" alt="설산과 전나무가 잔잔한 호수에 비친 아침 풍경" width="1280" height="853">
+      </div>
+      <div class="lightbox__foot">
+        <div class="lightbox__info">
+          <h2 class="lightbox__title" id="lightbox-title">작품 제목</h2>
+          <p class="lightbox__meta" id="lightbox-meta"></p>
+        </div>
+        <div class="lightbox__controls">
+          <button class="btn btn--quiet" type="button" id="lightbox-prev">이전 사진</button>
+          <button class="btn" type="button" id="lightbox-next">다음 사진</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer__lead">김영수 사진 일기는 사진과 짧은 기록만 차분히 남기는 개인 갤러리입니다.</p>
+      <p class="footer__credits" data-credits>
+        Photographs:
+        <a href="https://commons.wikimedia.org/wiki/File:Herbert_Lake_beim_Icefields_Parkway.jpg">Florian Fuchs</a> (CC BY 3.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg">Basile Morin</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Alley_in_Gamla_Stan,_Stockholm.jpg">OleNeitzel</a> (CC BY 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Boat_on_Pill_Foreshore_-_DSC_0175.jpg">Tadeusz Hare</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Slezsk%C3%A9_Beskydy_-_Ryt%C3%AD%C5%99sk%C3%A1_stezka_(cesta_N%C3%BDdek_-_Velk%C3%A1_%C4%8Cantoryje).JPG">Pudelek (Marcin Szala)</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Lamp_with_a_lampshade_illuminated_by_sunlight.jpg">LoMit</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:A_boat_rests_unused_near_the_Acheloos_river_delta.jpg">Dimitrios Tzortzis</a> (CC BY-SA 4.0),
+        <a href="https://commons.wikimedia.org/wiki/File:Desna_river_Vinn_meadow_2016_G9.jpg">George Chernilevsky</a> (Public domain, Wikimedia Commons).
+      </p>
+    </div>
+  </footer>
+
+  <script src="../shared/gallery.js"></script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

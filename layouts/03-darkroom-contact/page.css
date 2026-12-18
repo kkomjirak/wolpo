@@ -1,0 +1,427 @@
+/* Hallmark · shape: Photographic · genre: atmospheric · theme: Darkroom (deal 1/3, seed dark-museum-photography-gallery-6ed1·c8da0eaa·2026-12-16·r0) · job: visit · draw: 91cbdd
+ * hero: Banner · nav: masthead · footer: colophon block · imagery: photographs, library 10, mono · signature: two-column extra-large darkroom contact sheet with monochrome and original colour print toggle · darkroom: amber
+ * axes: dark/display-condensed/chromatic-amber · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, limited metadata under each plate to number and title so glare-free darkroom photographs dominate */
+/* Hallmark · waive 83 · personal photography gallery whose sole content is 10 large darkroom plates · senior photographer asked for a photo-centric large-thumbnail gallery */
+@import url("./tokens.css");
+@import url("./base.css");
+
+body {
+  color: var(--color-ink-2);
+  font-size: var(--text-md);
+  line-height: 1.6;
+}
+
+.skip {
+  position: absolute;
+  left: var(--space-md);
+  top: calc(-1 * var(--space-3xl));
+  z-index: var(--z-toast);
+  padding: var(--space-xs) var(--space-md);
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  text-decoration: none;
+}
+
+.skip:focus-visible {
+  top: var(--space-md);
+}
+
+/* Masthead Navigation */
+.masthead {
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  background: var(--color-paper);
+}
+
+.masthead__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  min-height: var(--space-2xl);
+  padding-block: var(--space-sm);
+}
+
+.masthead__title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 400;
+  color: var(--color-ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.masthead__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.masthead__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  color: var(--color-ink);
+  font-size: var(--text-md);
+  text-decoration: underline;
+  text-decoration-color: var(--color-rule);
+  white-space: nowrap;
+}
+
+.masthead__link:hover {
+  text-decoration-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* Compact Darkroom Hero */
+.hero {
+  padding-block: var(--space-xl) var(--space-lg);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--space-xl);
+  align-items: end;
+}
+
+.hero__head {
+  font-size: var(--text-display-s);
+  font-weight: 400;
+  color: var(--color-ink);
+  line-height: 1.1;
+  max-width: 18ch;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.hero__side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-md);
+}
+
+.hero__lead {
+  font-size: var(--text-lead);
+  color: var(--color-ink-2);
+  text-align: right;
+  max-width: 36ch;
+}
+
+/* Tone Toggle (Darkroom Mono vs Colour) */
+.tone-toggle {
+  display: inline-flex;
+  border: var(--rule-hair) solid var(--color-ink);
+}
+
+.tone-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 var(--space-lg);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-ink);
+  font-size: var(--text-md);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
+}
+
+.tone-btn + .tone-btn {
+  border-left: var(--rule-hair) solid var(--color-ink);
+}
+
+.tone-btn:hover {
+  color: var(--color-accent);
+}
+
+.tone-btn[aria-pressed="true"] {
+  background: transparent;
+  color: var(--color-accent);
+  box-shadow: inset 0 -4px 0 var(--color-accent);
+}
+
+/* Controls */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 var(--space-lg);
+  border: var(--rule-hair) solid var(--color-accent);
+  border-radius: 0;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  font-size: var(--text-md);
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.btn:hover {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn--outline {
+  background: transparent;
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+.btn--outline:hover {
+  background: var(--color-paper-2);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* Two-Column Extra-Large Darkroom Plates */
+.sheet-section {
+  padding-block: var(--space-xl) var(--section-gap-s);
+}
+
+.sheet-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2xl) var(--gap-columns);
+}
+
+.sheet-grid[data-tone="color"] [data-slot] > img {
+  filter: none;
+}
+
+.plate {
+  display: flex;
+  flex-direction: column;
+}
+
+.plate-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.plate-frame {
+  aspect-ratio: 3 / 2;
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+}
+
+.plate-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-top: var(--space-md);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  padding-bottom: var(--space-sm);
+  transition: border-color var(--dur-short) var(--ease-out);
+}
+
+.plate-trigger:hover .plate-meta {
+  border-color: var(--color-accent);
+}
+
+.plate-num {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-muted);
+  transition: color var(--dur-short) var(--ease-out);
+}
+
+.plate-trigger:hover .plate-num {
+  color: var(--color-accent);
+}
+
+.plate-title {
+  font-size: var(--text-lg);
+  font-weight: 500;
+  color: var(--color-ink);
+  flex: 1;
+}
+
+.plate-place {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+/* Lightbox Dialog */
+dialog.lightbox {
+  width: min(94%, 1240px);
+  max-width: 1240px;
+  max-height: 94dvh;
+  margin: auto;
+  padding: var(--space-lg);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: 0;
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+  overscroll-behavior: contain;
+}
+
+dialog.lightbox:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.lightbox::backdrop {
+  background: var(--color-backdrop);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.lightbox__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.lightbox__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.lightbox__count {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent);
+}
+
+.lightbox__stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-paper);
+  padding: var(--space-sm);
+}
+
+.lightbox__stage img {
+  max-height: 68dvh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.lightbox__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.lightbox__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.lightbox__title {
+  font-size: var(--text-xl);
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.lightbox__meta {
+  font-size: var(--text-md);
+  color: var(--color-ink-2);
+}
+
+.lightbox__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* Colophon Footer */
+.colophon {
+  border-top: var(--rule-hair) solid var(--color-rule);
+  background: var(--color-paper-2);
+  padding-block: var(--space-xl) var(--space-2xl);
+}
+
+.colophon__body {
+  max-width: 65ch;
+  font-size: var(--text-md);
+  color: var(--color-ink-2);
+  margin-bottom: var(--space-md);
+}
+
+.colophon__credits {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 60rem) {
+  .hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-md);
+  }
+
+  .hero__side {
+    align-items: flex-start;
+  }
+
+  .hero__lead {
+    text-align: left;
+  }
+}
+
+@media (max-width: 48rem) {
+  .sheet-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-xl);
+  }
+
+  dialog.lightbox {
+    width: 96%;
+    padding: var(--space-md);
+  }
+
+  .lightbox__controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .tone-btn,
+  .plate-meta,
+  .plate-num {
+    transition: none;
+  }
+}

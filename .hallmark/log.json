@@ -1,0 +1,217 @@
+[
+ {
+  "shape": "Portfolio Grid",
+  "theme": "refract",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "Banner",
+  "nav": "edge-aligned",
+  "footer": "colophon block",
+  "imagery": "photographs, library 12, natural",
+  "photos": [
+   "hallasan",
+   "beskydy",
+   "goversheide",
+   "rosa-canina",
+   "lime-autumn",
+   "dulmen-trees",
+   "herbert-lake",
+   "pill-foreshore",
+   "desna-river",
+   "gamla-stan",
+   "munster-arkaden",
+   "lamp-shadow"
+  ],
+  "entry": "layouts/06-iphone-photos-refract/index.html",
+  "fingerprint": "light-grotesk-cool-banner-photos-app-at",
+  "sections": [
+   "hero",
+   "albums",
+   "sticky-groups",
+   "footer"
+  ],
+  "signature": "iPhone Photos style chronological date groups with state-aware sticky headers, zoom-in toggle and filmstrip lightbox",
+  "waived": [
+   "83"
+  ],
+  "prompt": "add iPhone Photos app theme gallery for senior photographer",
+  "date": "2026-12-16",
+  "mode": "build"
+ },
+ {
+  "shape": "Bento Grid",
+  "theme": "hedgerow",
+  "axes": "dark/high-contrast-serif/chromatic-green",
+  "hero": "Banner",
+  "nav": "slab",
+  "footer": "colophon block",
+  "imagery": "photographs, library 8, natural",
+  "photos": [
+   "hallasan",
+   "goversheide",
+   "rosa-canina",
+   "herbert-lake",
+   "olkhon",
+   "beskydy",
+   "munster-arkaden",
+   "acheloos-boat",
+   "desna-river"
+  ],
+  "entry": "layouts/05-exhibition-hedgerow/index.html",
+  "fingerprint": "dark-serif-green-banner-bento-ed",
+  "sections": [
+   "hero",
+   "exhibition-wall",
+   "footer"
+  ],
+  "signature": "asymmetric twelve-column museum exhibition wall on deep leaf green",
+  "waived": [
+   "83"
+  ],
+  "prompt": "senior photographer online gallery 5 layouts",
+  "date": "2026-12-16",
+  "mode": "build"
+ },
+ {
+  "shape": "Catalogue",
+  "theme": "ribbon",
+  "axes": "light/grotesk-sans/chromatic-teal",
+  "hero": "Banner",
+  "nav": "slab",
+  "footer": "colophon block",
+  "imagery": "photographs, library 8, muted",
+  "photos": [
+   "herbert-lake",
+   "hallasan",
+   "gamla-stan",
+   "pill-foreshore",
+   "beskydy",
+   "lamp-shadow",
+   "acheloos-boat",
+   "desna-river"
+  ],
+  "entry": "layouts/04-insta-feed-ribbon/index.html",
+  "fingerprint": "light-grotesk-teal-banner-feed-at",
+  "sections": [
+   "rail",
+   "feed",
+   "footer"
+  ],
+  "signature": "early Instagram single-column large photo feed with sticky desktop rail",
+  "waived": [
+   "83"
+  ],
+  "prompt": "senior photographer online gallery 5 layouts",
+  "date": "2026-12-16",
+  "mode": "build"
+ },
+ {
+  "shape": "Photographic",
+  "theme": "darkroom",
+  "axes": "dark/display-condensed/chromatic-amber",
+  "hero": "Banner",
+  "nav": "masthead",
+  "footer": "colophon block",
+  "imagery": "photographs, library 10, mono",
+  "photos": [
+   "alaska-peak",
+   "dulmen-trees",
+   "sholayar-boat",
+   "hallasan",
+   "tatry-winter",
+   "herbert-lake",
+   "acheloos-boat",
+   "pill-foreshore",
+   "olkhon",
+   "desna-river"
+  ],
+  "entry": "layouts/03-darkroom-contact/index.html",
+  "fingerprint": "dark-condensed-amber-banner-contact-at",
+  "sections": [
+   "hero",
+   "contact-sheet",
+   "footer"
+  ],
+  "signature": "two-column extra-large darkroom contact sheet with mono/color toggle",
+  "waived": [
+   "83"
+  ],
+  "prompt": "senior photographer online gallery 5 layouts",
+  "date": "2026-12-16",
+  "mode": "build"
+ },
+ {
+  "shape": "Portfolio Grid",
+  "theme": "terrazzo",
+  "axes": "light/geometric-sans/warm",
+  "hero": "Banner",
+  "nav": "edge-aligned",
+  "footer": "letter close",
+  "imagery": "photographs, library 12, natural",
+  "photos": [
+   "herbert-lake",
+   "hallasan",
+   "olkhon",
+   "gamla-stan",
+   "pill-foreshore",
+   "dover-cliffs",
+   "beskydy",
+   "church-street",
+   "rosa-canina",
+   "acheloos-boat",
+   "lamp-shadow",
+   "desna-river"
+  ],
+  "entry": "layouts/02-insta-grid-terrazzo/index.html",
+  "fingerprint": "light-geo-warm-banner-square-mm",
+  "sections": [
+   "hero",
+   "square-grid",
+   "footer"
+  ],
+  "signature": "early Instagram 1:1 square grid with 3-col and 2-col large toggle",
+  "waived": [
+   "83"
+  ],
+  "prompt": "senior photographer online gallery 5 layouts",
+  "date": "2026-12-16",
+  "mode": "build"
+ },
+ {
+  "shape": "Portfolio Grid",
+  "theme": "atelier",
+  "axes": "light/roman-serif/cool",
+  "hero": "Banner",
+  "nav": "edge-aligned",
+  "footer": "mast",
+  "imagery": "photographs, library 12, warm",
+  "photos": [
+   "hallasan",
+   "gamla-stan",
+   "herbert-lake",
+   "goversheide",
+   "pill-foreshore",
+   "munster-arkaden",
+   "beskydy",
+   "olkhon",
+   "lamp-shadow",
+   "acheloos-boat",
+   "rosa-canina",
+   "desna-river"
+  ],
+  "entry": "layouts/01-pinterest-atelier/index.html",
+  "fingerprint": "light-serif-cool-banner-masonry-editorial",
+  "sections": [
+   "hero",
+   "filter",
+   "masonry",
+   "footer"
+  ],
+  "signature": "three-column large Pinterest masonry of cotton-matted prints",
+  "waived": [
+   "83"
+  ],
+  "prompt": "senior photographer online gallery 5 layouts",
+  "date": "2026-12-16",
+  "mode": "build"
+ }
+]

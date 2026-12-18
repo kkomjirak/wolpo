@@ -1,0 +1,415 @@
+/* Hallmark · shape: Bento Grid · genre: editorial · theme: Hedgerow (deal 2/3, seed personal-photography-gallery-senior-2ab3·c8da0eaa·2026-12-16·r1) · job: visit · draw: 3c911f
+ * hero: Banner · nav: slab · footer: colophon block · imagery: photographs, library 8, natural · signature: asymmetric twelve-column museum exhibition wall on deep leaf green with cream ink · hedgerow: hedge
+ * axes: dark/high-contrast-serif/chromatic-green · posture: drenched · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: P, paced the 12-column wall in 12 / 5+7 / 6+6 / 7+5 / 6+6 beats so each print commands attention */
+/* Hallmark · waive 83 · personal photography gallery whose sole content is 8 exhibition photographs · senior photographer asked for an image-first large-thumbnail gallery */
+@import url("./tokens.css");
+@import url("./base.css");
+
+body {
+  color: var(--color-ink-2);
+  font-size: var(--text-md);
+  line-height: 1.65;
+}
+
+.skip {
+  position: absolute;
+  left: var(--space-md);
+  top: calc(-1 * var(--space-3xl));
+  z-index: var(--z-toast);
+  padding: var(--space-xs) var(--space-md);
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  text-decoration: none;
+}
+
+.skip:focus-visible {
+  top: var(--space-md);
+}
+
+/* Header */
+.wall-nav {
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  background: var(--color-paper-2);
+}
+
+.wall-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  min-height: var(--space-2xl);
+  padding-block: var(--space-sm);
+}
+
+.wall-nav__mark {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 400;
+  color: var(--color-ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.wall-nav__links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.wall-nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  white-space: nowrap;
+}
+
+.wall-nav__link:hover {
+  color: var(--color-accent);
+}
+
+/* Compact Banner Hero */
+.wall-hero {
+  padding-block: var(--space-xl) var(--space-lg);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.wall-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--space-xl);
+  align-items: end;
+}
+
+.wall-hero__title {
+  font-size: var(--text-display-s);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--color-ink);
+  max-width: 16ch;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.wall-hero__side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.wall-hero__lead {
+  font-size: var(--text-lead);
+  color: var(--color-ink-2);
+  max-width: 38ch;
+}
+
+/* Controls */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 var(--space-lg);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-pill);
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  font-size: var(--text-md);
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.btn:hover {
+  background: var(--color-accent-2);
+  border-color: var(--color-accent-2);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--color-ink);
+  border-color: var(--color-accent);
+}
+
+.btn--outline:hover {
+  background: var(--color-paper-3);
+  color: var(--color-ink);
+  border-color: var(--color-accent-2);
+}
+
+/* Asymmetric 12-Column Museum Exhibition Wall */
+.exhibition {
+  padding-block: var(--space-xl) var(--section-gap-s);
+}
+
+.wall-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-2xl) var(--gap-columns);
+  align-items: start;
+}
+
+.work {
+  display: flex;
+  flex-direction: column;
+}
+
+.work--span-12 {
+  grid-column: span 12;
+}
+
+.work--span-7 {
+  grid-column: span 7;
+}
+
+.work--span-6 {
+  grid-column: span 6;
+}
+
+.work--span-5 {
+  grid-column: span 5;
+}
+
+.work-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.work-frame {
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+}
+
+.work-frame--pano {
+  aspect-ratio: 16 / 9;
+}
+
+.work-frame--wide {
+  aspect-ratio: 4 / 3;
+}
+
+.work-frame--tall {
+  aspect-ratio: 4 / 5;
+}
+
+.work-frame--half {
+  aspect-ratio: 3 / 2;
+}
+
+.work-frame > img {
+  outline: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 8%, transparent);
+  outline-offset: -1px;
+}
+
+.work-caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-top: var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  transition: border-color var(--dur-short) var(--ease-out);
+}
+
+.work-trigger:hover .work-caption {
+  border-color: var(--color-accent);
+}
+
+.work-title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 400;
+  color: var(--color-ink);
+  line-height: 1.25;
+}
+
+.work-note {
+  font-size: var(--text-md);
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+/* Lightbox Dialog */
+dialog.lightbox {
+  width: min(94%, 1220px);
+  max-width: 1220px;
+  max-height: 94dvh;
+  margin: auto;
+  padding: var(--space-lg);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: 0;
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+  overscroll-behavior: contain;
+}
+
+dialog.lightbox:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.lightbox::backdrop {
+  background: var(--color-backdrop);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.lightbox__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.lightbox__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.lightbox__count {
+  font-size: var(--text-md);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent);
+}
+
+.lightbox__stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-paper);
+  padding: var(--space-sm);
+}
+
+.lightbox__stage img {
+  max-height: 68dvh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.lightbox__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.lightbox__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.lightbox__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 400;
+  color: var(--color-ink);
+}
+
+.lightbox__meta {
+  font-size: var(--text-md);
+  color: var(--color-ink-2);
+}
+
+.lightbox__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* Footer */
+.colophon {
+  border-top: 2px solid var(--color-accent);
+  background: var(--color-paper-2);
+  padding-block: var(--space-xl) var(--space-2xl);
+}
+
+.colophon__lead {
+  font-size: var(--text-md);
+  color: var(--color-ink-2);
+  max-width: 65ch;
+  margin-bottom: var(--space-md);
+}
+
+.colophon__credits {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 60rem) {
+  .wall-hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-md);
+  }
+
+  .wall-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-xl);
+  }
+
+  .work--span-12,
+  .work--span-7,
+  .work--span-6,
+  .work--span-5 {
+    grid-column: span 1;
+  }
+
+  .work-frame--pano,
+  .work-frame--wide,
+  .work-frame--half {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (max-width: 40rem) {
+  .work-title {
+    font-size: var(--text-lg);
+  }
+
+  dialog.lightbox {
+    width: 96%;
+    padding: var(--space-md);
+  }
+
+  .lightbox__controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .work-caption {
+    transition: none;
+  }
+}
